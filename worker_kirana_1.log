@@ -1,0 +1,99 @@
+=================================================================
+  KIRANA WORKER 1: Queries 0 to 23
+  Target Output: kirana_part1.csv
+=================================================================
+Worker 1: Loaded 0 existing phones and 0 existing names
+
+[W1][1/23] Query: 'kirana store in Sigra Varanasi'
+  Found 34 cards in feed
+  [W1] Saved +27 stores from query 'kirana store in Sigra Varanasi' (Total: 27)
+
+[W1][2/23] Query: 'general store in Sigra Varanasi'
+  Found 34 cards in feed
+  [W1] Saved +18 stores from query 'general store in Sigra Varanasi' (Total: 45)
+
+[W1][3/23] Query: 'grocery store in Sigra Varanasi'
+  Found 40 cards in feed
+  [W1] Saved +16 stores from query 'grocery store in Sigra Varanasi' (Total: 61)
+
+[W1][4/23] Query: 'kirana store in Mahmoorganj Varanasi'
+  Found 34 cards in feed
+  [W1] Saved +22 stores from query 'kirana store in Mahmoorganj Varanasi' (Total: 83)
+
+[W1][5/23] Query: 'general store in Mahmoorganj Varanasi'
+  Found 34 cards in feed
+  [W1] Saved +13 stores from query 'general store in Mahmoorganj Varanasi' (Total: 96)
+
+[W1][6/23] Query: 'kirana store in Rathyatra Varanasi'
+  Found 34 cards in feed
+  [W1] Saved +9 stores from query 'kirana store in Rathyatra Varanasi' (Total: 105)
+
+[W1][7/23] Query: 'general store in Rathyatra Varanasi'
+  Found 40 cards in feed
+  [W1] Saved +17 stores from query 'general store in Rathyatra Varanasi' (Total: 122)
+
+[W1][8/23] Query: 'kirana store in Maldahiya Varanasi'
+  Found 34 cards in feed
+  [W1] Saved +21 stores from query 'kirana store in Maldahiya Varanasi' (Total: 143)
+
+[W1][9/23] Query: 'general store in Cantt Varanasi'
+  Found 34 cards in feed
+  [W1] Saved +20 stores from query 'general store in Cantt Varanasi' (Total: 163)
+
+[W1][10/23] Query: 'kirana store near Varanasi Cantt station'
+  Found 34 cards in feed
+  [W1] Saved +13 stores from query 'kirana store near Varanasi Cantt station' (Total: 176)
+
+[W1][11/23] Query: 'general store in Cantonment Varanasi'
+  Found 34 cards in feed
+  [W1] Saved +10 stores from query 'general store in Cantonment Varanasi' (Total: 186)
+
+[W1][12/23] Query: 'kirana store in Nadesar Varanasi'
+  Found 34 cards in feed
+  [W1] Saved +17 stores from query 'kirana store in Nadesar Varanasi' (Total: 203)
+
+[W1][13/23] Query: 'general store in Nadesar Varanasi'
+  Found 34 cards in feed
+  [W1] Saved +7 stores from query 'general store in Nadesar Varanasi' (Total: 210)
+
+[W1][14/23] Query: 'kirana store in Lahurabir Varanasi'
+  Found 34 cards in feed
+  [W1] Saved +13 stores from query 'kirana store in Lahurabir Varanasi' (Total: 223)
+
+[W1][15/23] Query: 'general store in Lahurabir Varanasi'
+  Found 34 cards in feed
+  [W1] Saved +9 stores from query 'general store in Lahurabir Varanasi' (Total: 232)
+
+[W1][16/23] Query: 'kirana store in Chetganj Varanasi'
+  Found 34 cards in feed
+  [W1] Saved +6 stores from query 'kirana store in Chetganj Varanasi' (Total: 238)
+
+[W1][17/23] Query: 'general store in Chetganj Varanasi'
+  Found 34 cards in feed
+  [W1] Saved +11 stores from query 'general store in Chetganj Varanasi' (Total: 249)
+
+[W1][18/23] Query: 'kirana store in Orderly Bazar Varanasi'
+  Found 34 cards in feed
+  [W1] Saved +4 stores from query 'kirana store in Orderly Bazar Varanasi' (Total: 253)
+
+[W1][19/23] Query: 'general store in Orderly Bazar Varanasi'
+  Found 34 cards in feed
+  [W1] Saved +10 stores from query 'general store in Orderly Bazar Varanasi' (Total: 263)
+
+[W1][20/23] Query: 'kirana store in Bhojubir Varanasi'
+  Found 40 cards in feed
+  [W1] Saved +3 stores from query 'kirana store in Bhojubir Varanasi' (Total: 266)
+
+[W1][21/23] Query: 'general store in Bhojubir Varanasi'
+  Found 34 cards in feed
+  [W1] Saved +4 stores from query 'general store in Bhojubir Varanasi' (Total: 270)
+
+[W1][22/23] Query: 'supermarket in Sigra Mahmoorganj Varanasi'
+  Found 34 cards in feed
+  [W1] Saved +5 stores from query 'supermarket in Sigra Mahmoorganj Varanasi' (Total: 275)
+
+[W1][23/23] Query: 'departmental store in Cantt Varanasi'
+  Found 34 cards in feed
+  [W1] Saved +6 stores from query 'departmental store in Cantt Varanasi' (Total: 281)
+
+✓ Worker 1 completed! Total records saved: 281 to kirana_part1.csv

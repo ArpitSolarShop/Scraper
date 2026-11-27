@@ -1,0 +1,99 @@
+=================================================================
+  KIRANA WORKER 3: Queries 46 to 69
+  Target Output: kirana_part3.csv
+=================================================================
+Worker 3: Loaded 0 existing phones and 0 existing names
+
+[W3][1/23] Query: 'kirana store in Shivpur Varanasi'
+  Found 27 cards in feed
+  [W3] Saved +24 stores from query 'kirana store in Shivpur Varanasi' (Total: 24)
+
+[W3][2/23] Query: 'general store in Shivpur Varanasi'
+  Found 34 cards in feed
+  [W3] Saved +16 stores from query 'general store in Shivpur Varanasi' (Total: 40)
+
+[W3][3/23] Query: 'kirana store in Sarnath Varanasi'
+  Found 34 cards in feed
+  [W3] Saved +32 stores from query 'kirana store in Sarnath Varanasi' (Total: 72)
+
+[W3][4/23] Query: 'general store in Sarnath Varanasi'
+  Found 34 cards in feed
+  [W3] Saved +13 stores from query 'general store in Sarnath Varanasi' (Total: 85)
+
+[W3][5/23] Query: 'kirana store in Pandeypur Varanasi'
+  Found 40 cards in feed
+  [W3] Saved +34 stores from query 'kirana store in Pandeypur Varanasi' (Total: 119)
+
+[W3][6/23] Query: 'general store in Pandeypur Varanasi'
+  Found 34 cards in feed
+  [W3] Saved +5 stores from query 'general store in Pandeypur Varanasi' (Total: 124)
+
+[W3][7/23] Query: 'kirana store in Paharia Varanasi'
+  Found 34 cards in feed
+  [W3] Saved +18 stores from query 'kirana store in Paharia Varanasi' (Total: 142)
+
+[W3][8/23] Query: 'general store in Paharia Varanasi'
+  Found 34 cards in feed
+  [W3] Saved +6 stores from query 'general store in Paharia Varanasi' (Total: 148)
+
+[W3][9/23] Query: 'kirana store in Ashapur Varanasi'
+  Found 34 cards in feed
+  [W3] Saved +17 stores from query 'kirana store in Ashapur Varanasi' (Total: 165)
+
+[W3][10/23] Query: 'general store in Ashapur Varanasi'
+  Found 34 cards in feed
+  [W3] Saved +9 stores from query 'general store in Ashapur Varanasi' (Total: 174)
+
+[W3][11/23] Query: 'kirana store in Tarna Varanasi'
+  Found 34 cards in feed
+  [W3] Saved +11 stores from query 'kirana store in Tarna Varanasi' (Total: 185)
+
+[W3][12/23] Query: 'kirana store in Harhua Varanasi'
+  Found 34 cards in feed
+  [W3] Saved +28 stores from query 'kirana store in Harhua Varanasi' (Total: 213)
+
+[W3][13/23] Query: 'general store in Gilat Bazar Varanasi'
+  Found 34 cards in feed
+  [W3] Saved +7 stores from query 'general store in Gilat Bazar Varanasi' (Total: 220)
+
+[W3][14/23] Query: 'kirana store in Manduadih Varanasi'
+  Found 34 cards in feed
+  [W3] Saved +22 stores from query 'kirana store in Manduadih Varanasi' (Total: 242)
+
+[W3][15/23] Query: 'general store in Manduadih Varanasi'
+  Found 34 cards in feed
+  [W3] Saved +10 stores from query 'general store in Manduadih Varanasi' (Total: 252)
+
+[W3][16/23] Query: 'kirana store in DLW BLW Varanasi'
+  Found 34 cards in feed
+  [W3] Saved +17 stores from query 'kirana store in DLW BLW Varanasi' (Total: 269)
+
+[W3][17/23] Query: 'general store in DLW Varanasi'
+  Found 34 cards in feed
+  [W3] Saved +12 stores from query 'general store in DLW Varanasi' (Total: 281)
+
+[W3][18/23] Query: 'kirana store in Kakarmatta Varanasi'
+  Found 34 cards in feed
+  [W3] Saved +22 stores from query 'kirana store in Kakarmatta Varanasi' (Total: 303)
+
+[W3][19/23] Query: 'kirana store in Chitaipur Varanasi'
+  Found 40 cards in feed
+  [W3] Saved +29 stores from query 'kirana store in Chitaipur Varanasi' (Total: 332)
+
+[W3][20/23] Query: 'general store in Chitaipur Varanasi'
+  Found 34 cards in feed
+  [W3] Saved +13 stores from query 'general store in Chitaipur Varanasi' (Total: 345)
+
+[W3][21/23] Query: 'kirana store in Sunderpur Varanasi'
+  Found 34 cards in feed
+  [W3] Saved +21 stores from query 'kirana store in Sunderpur Varanasi' (Total: 366)
+
+[W3][22/23] Query: 'kirana store in Ramnagar Varanasi'
+  Found 34 cards in feed
+  [W3] Saved +28 stores from query 'kirana store in Ramnagar Varanasi' (Total: 394)
+
+[W3][23/23] Query: 'general store in Ramnagar Varanasi'
+  Found 34 cards in feed
+  [W3] Saved +9 stores from query 'general store in Ramnagar Varanasi' (Total: 403)
+
+✓ Worker 3 completed! Total records saved: 403 to kirana_part3.csv

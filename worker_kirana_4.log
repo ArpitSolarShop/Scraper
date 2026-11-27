@@ -1,0 +1,99 @@
+=================================================================
+  KIRANA WORKER 4: Queries 69 to 92
+  Target Output: kirana_part4.csv
+=================================================================
+Worker 4: Loaded 0 existing phones and 0 existing names
+
+[W4][1/23] Query: 'kirana store in Rohania Varanasi'
+  Found 34 cards in feed
+  [W4] Saved +33 stores from query 'kirana store in Rohania Varanasi' (Total: 33)
+
+[W4][2/23] Query: 'general store in Rohania Varanasi'
+  Found 34 cards in feed
+  [W4] Saved +26 stores from query 'general store in Rohania Varanasi' (Total: 59)
+
+[W4][3/23] Query: 'kirana store in Mohan Serai Varanasi'
+  Found 34 cards in feed
+  [W4] Saved +25 stores from query 'kirana store in Mohan Serai Varanasi' (Total: 84)
+
+[W4][4/23] Query: 'kirana store in Rajatalab Varanasi'
+  Found 34 cards in feed
+  [W4] Saved +14 stores from query 'kirana store in Rajatalab Varanasi' (Total: 98)
+
+[W4][5/23] Query: 'general store in Rajatalab Varanasi'
+  Found 34 cards in feed
+  [W4] Saved +16 stores from query 'general store in Rajatalab Varanasi' (Total: 114)
+
+[W4][6/23] Query: 'kirana store in Mirzamurad Varanasi'
+  Found 34 cards in feed
+  [W4] Saved +13 stores from query 'kirana store in Mirzamurad Varanasi' (Total: 127)
+
+[W4][7/23] Query: 'kirana store in Babatpur Varanasi'
+  Found 34 cards in feed
+  [W4] Saved +14 stores from query 'kirana store in Babatpur Varanasi' (Total: 141)
+
+[W4][8/23] Query: 'kirana store in Cholapur Varanasi'
+  Found 34 cards in feed
+  [W4] Saved +20 stores from query 'kirana store in Cholapur Varanasi' (Total: 161)
+
+[W4][9/23] Query: 'kirana store in Chaubepur Varanasi'
+  Found 34 cards in feed
+  [W4] Saved +14 stores from query 'kirana store in Chaubepur Varanasi' (Total: 175)
+
+[W4][10/23] Query: 'kirana store in Sewapuri Varanasi'
+  Found 34 cards in feed
+  [W4] Saved +11 stores from query 'kirana store in Sewapuri Varanasi' (Total: 186)
+
+[W4][11/23] Query: 'kirana store in Pindra Varanasi'
+  Found 34 cards in feed
+  [W4] Saved +9 stores from query 'kirana store in Pindra Varanasi' (Total: 195)
+
+[W4][12/23] Query: 'grocery store in 221001 Varanasi'
+  Found 34 cards in feed
+  [W4] Saved +18 stores from query 'grocery store in 221001 Varanasi' (Total: 213)
+
+[W4][13/23] Query: 'kirana store in 221002 Varanasi'
+  Found 34 cards in feed
+  [W4] Saved +7 stores from query 'kirana store in 221002 Varanasi' (Total: 220)
+
+[W4][14/23] Query: 'general store in 221003 Varanasi'
+  Found 40 cards in feed
+  [W4] Saved +21 stores from query 'general store in 221003 Varanasi' (Total: 241)
+
+[W4][15/23] Query: 'kirana store in 221004 Varanasi'
+  Found 34 cards in feed
+  [W4] Saved +8 stores from query 'kirana store in 221004 Varanasi' (Total: 249)
+
+[W4][16/23] Query: 'general store in 221005 Varanasi'
+  Found 34 cards in feed
+  [W4] Saved +14 stores from query 'general store in 221005 Varanasi' (Total: 263)
+
+[W4][17/23] Query: 'kirana store in 221006 Varanasi'
+  Found 40 cards in feed
+  [W4] Saved +1 stores from query 'kirana store in 221006 Varanasi' (Total: 264)
+
+[W4][18/23] Query: 'general store in 221007 Varanasi'
+  Found 34 cards in feed
+  [W4] Saved +6 stores from query 'general store in 221007 Varanasi' (Total: 270)
+
+[W4][19/23] Query: 'kirana store in 221008 Varanasi'
+  Found 40 cards in feed
+  [W4] Saved +10 stores from query 'kirana store in 221008 Varanasi' (Total: 280)
+
+[W4][20/23] Query: 'general store in 221010 Varanasi'
+  Found 40 cards in feed
+  [W4] Saved +17 stores from query 'general store in 221010 Varanasi' (Total: 297)
+
+[W4][21/23] Query: 'kirana store in 221011 Varanasi'
+  Found 34 cards in feed
+  [W4] Saved +11 stores from query 'kirana store in 221011 Varanasi' (Total: 308)
+
+[W4][22/23] Query: 'grocery store in 221106 Varanasi'
+  Found 40 cards in feed
+  [W4] Saved +9 stores from query 'grocery store in 221106 Varanasi' (Total: 317)
+
+[W4][23/23] Query: 'supermarket in Varanasi'
+  Found 34 cards in feed
+  [W4] Saved +5 stores from query 'supermarket in Varanasi' (Total: 322)
+
+✓ Worker 4 completed! Total records saved: 322 to kirana_part4.csv

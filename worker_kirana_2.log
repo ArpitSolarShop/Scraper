@@ -1,0 +1,99 @@
+=================================================================
+  KIRANA WORKER 2: Queries 23 to 46
+  Target Output: kirana_part2.csv
+=================================================================
+Worker 2: Loaded 0 existing phones and 0 existing names
+
+[W2][1/23] Query: 'kirana store in Godowlia Varanasi'
+  Found 34 cards in feed
+  [W2] Saved +28 stores from query 'kirana store in Godowlia Varanasi' (Total: 28)
+
+[W2][2/23] Query: 'general store in Godowlia Varanasi'
+  Found 34 cards in feed
+  [W2] Saved +13 stores from query 'general store in Godowlia Varanasi' (Total: 41)
+
+[W2][3/23] Query: 'kirana store in Chowk Varanasi'
+  Found 34 cards in feed
+  [W2] Saved +22 stores from query 'kirana store in Chowk Varanasi' (Total: 63)
+
+[W2][4/23] Query: 'general store in Chowk Varanasi'
+  Found 34 cards in feed
+  [W2] Saved +25 stores from query 'general store in Chowk Varanasi' (Total: 88)
+
+[W2][5/23] Query: 'kirana store in Thatheri Bazar Varanasi'
+  Found 34 cards in feed
+  [W2] Saved +14 stores from query 'kirana store in Thatheri Bazar Varanasi' (Total: 102)
+
+[W2][6/23] Query: 'kirana store in Maidagin Varanasi'
+  Found 34 cards in feed
+  [W2] Saved +17 stores from query 'kirana store in Maidagin Varanasi' (Total: 119)
+
+[W2][7/23] Query: 'general store in Bulanala Varanasi'
+  Found 34 cards in feed
+  [W2] Saved +19 stores from query 'general store in Bulanala Varanasi' (Total: 138)
+
+[W2][8/23] Query: 'kirana store in Dashashwamedh Varanasi'
+  Found 34 cards in feed
+  [W2] Saved +7 stores from query 'kirana store in Dashashwamedh Varanasi' (Total: 145)
+
+[W2][9/23] Query: 'kirana store in Assi Varanasi'
+  Found 34 cards in feed
+  [W2] Saved +12 stores from query 'kirana store in Assi Varanasi' (Total: 157)
+
+[W2][10/23] Query: 'general store in Assi Ghat Varanasi'
+  Found 34 cards in feed
+  [W2] Saved +6 stores from query 'general store in Assi Ghat Varanasi' (Total: 163)
+
+[W2][11/23] Query: 'grocery store in Assi Varanasi'
+  Found 34 cards in feed
+  [W2] Saved +11 stores from query 'grocery store in Assi Varanasi' (Total: 174)
+
+[W2][12/23] Query: 'kirana store in Lanka Varanasi'
+  Found 34 cards in feed
+  [W2] Saved +29 stores from query 'kirana store in Lanka Varanasi' (Total: 203)
+
+[W2][13/23] Query: 'general store in Lanka BHU Varanasi'
+  Found 34 cards in feed
+  [W2] Saved +16 stores from query 'general store in Lanka BHU Varanasi' (Total: 219)
+
+[W2][14/23] Query: 'kirana store in Bhelupur Varanasi'
+  Found 40 cards in feed
+  [W2] Saved +30 stores from query 'kirana store in Bhelupur Varanasi' (Total: 249)
+
+[W2][15/23] Query: 'general store in Bhelupur Varanasi'
+  Found 34 cards in feed
+  [W2] Saved +11 stores from query 'general store in Bhelupur Varanasi' (Total: 260)
+
+[W2][16/23] Query: 'kirana store in Durgakund Varanasi'
+  Found 34 cards in feed
+  [W2] Saved +14 stores from query 'kirana store in Durgakund Varanasi' (Total: 274)
+
+[W2][17/23] Query: 'general store in Durgakund Varanasi'
+  Found 34 cards in feed
+  [W2] Saved +5 stores from query 'general store in Durgakund Varanasi' (Total: 279)
+
+[W2][18/23] Query: 'kirana store in Sonarpura Varanasi'
+  Found 34 cards in feed
+  [W2] Saved +8 stores from query 'kirana store in Sonarpura Varanasi' (Total: 287)
+
+[W2][19/23] Query: 'kirana store in Shivala Varanasi'
+  Found 40 cards in feed
+  [W2] Saved +6 stores from query 'kirana store in Shivala Varanasi' (Total: 293)
+
+[W2][20/23] Query: 'kirana store in Gurubagh Varanasi'
+  Found 34 cards in feed
+  [W2] Saved +8 stores from query 'kirana store in Gurubagh Varanasi' (Total: 301)
+
+[W2][21/23] Query: 'kirana store in Kamachha Varanasi'
+  Found 40 cards in feed
+  [W2] Saved +4 stores from query 'kirana store in Kamachha Varanasi' (Total: 305)
+
+[W2][22/23] Query: 'kirana store in Khojwan Varanasi'
+  Found 34 cards in feed
+  [W2] Saved +11 stores from query 'kirana store in Khojwan Varanasi' (Total: 316)
+
+[W2][23/23] Query: 'supermarket in Lanka Bhelupur Varanasi'
+  Found 34 cards in feed
+  [W2] Saved +2 stores from query 'supermarket in Lanka Bhelupur Varanasi' (Total: 318)
+
+✓ Worker 2 completed! Total records saved: 318 to kirana_part2.csv
